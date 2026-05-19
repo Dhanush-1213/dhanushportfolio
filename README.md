@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🚀 Dhanush's Portfolio
+#  Dhanush's Portfolio
 
 **Personal developer portfolio built with React + Vite**
 
@@ -13,13 +13,13 @@
 
 ---
 
-## ✨ Overview
+##  Overview
 
 A clean, responsive personal portfolio showcasing my projects, technical skills, and journey as a Full-Stack & AI/ML developer. Built with React 19, featuring smooth scroll animations, dark/light mode, an interactive particle background, and a working contact form.
 
 ---
 
-## 🖼️ Sections
+##  Sections
 
 | Section | Description |
 |---|---|
@@ -31,7 +31,7 @@ A clean, responsive personal portfolio showcasing my projects, technical skills,
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Framework:** React 19 + Vite 8
 - **Icons:** react-icons
@@ -41,7 +41,7 @@ A clean, responsive personal portfolio showcasing my projects, technical skills,
 
 ---
 
-## 📂 Projects Featured
+##  Projects Featured
 
 | # | Project | Stack |
 |---|---|---|
@@ -54,7 +54,7 @@ A clean, responsive personal portfolio showcasing my projects, technical skills,
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -88,7 +88,7 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ---
 
-## 📧 EmailJS Setup
+##  EmailJS Setup
 
 The contact form uses [EmailJS](https://www.emailjs.com/). To make it work locally:
 
@@ -107,7 +107,7 @@ emailjs.sendForm(
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 dhanushportfolio/
@@ -137,7 +137,7 @@ dhanushportfolio/
 
 ---
 
-## 🎨 Customization
+##  Customization
 
 All portfolio content (name, bio, projects, links) is centralized in one place:
 
@@ -145,7 +145,7 @@ All portfolio content (name, bio, projects, links) is centralized in one place:
 
 ---
 
-## 📬 Contact
+##  Contact
 
 **Dhanush** · B.Tech CSE (AI & ML) @ PES University · Intern @ RAPID
 
