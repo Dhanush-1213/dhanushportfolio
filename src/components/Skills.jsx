@@ -56,7 +56,7 @@ export default function Skills() {
             aria-label="Python"
           >
             <img
-              src="https://techstack-generator.vercel.app/python-icon.svg"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
               alt="Python"
             />
           </a>
@@ -68,7 +68,7 @@ export default function Skills() {
             aria-label="JavaScript"
           >
             <img
-              src="https://techstack-generator.vercel.app/js-icon.svg"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
               alt="JavaScript"
             />
           </a>
@@ -80,7 +80,7 @@ export default function Skills() {
             aria-label="React"
           >
             <img
-              src="https://techstack-generator.vercel.app/react-icon.svg"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
               alt="React"
             />
           </a>
@@ -116,7 +116,7 @@ export default function Skills() {
             aria-label="MySQL"
           >
             <img
-              src="https://techstack-generator.vercel.app/mysql-icon.svg"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
               alt="MySQL"
             />
           </a>
@@ -188,7 +188,7 @@ export default function Skills() {
             aria-label="Docker"
           >
             <img
-              src="https://techstack-generator.vercel.app/docker-icon.svg"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
               alt="Docker"
             />
           </a>
